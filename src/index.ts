@@ -1022,7 +1022,7 @@ export declare function queueWriteBuffer(
   _queue: GPUQueue,
   _buffer: GPUBuffer,
   _bufferOffset: number,
-  _data: Uint8Array | Buffer
+  _data: Uint8Array
 ): void;
 
 /**
@@ -1037,7 +1037,7 @@ export declare function queueWriteTexture(
     dataLayout: GPUImageDataLayout;
     size: GPUExtent3D;
   },
-  _data: Uint8Array | Buffer
+  _data: Uint8Array
 ): void;
 
 /**
